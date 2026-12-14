@@ -15905,8 +15905,8 @@ function makeEnemyStatsByTier(type, t){
 
   const mapMods = getCurrentMapCombatMods();
   return {
-    hp:  baseHp  * 4.5 * s.hpMul * Number(mapMods.monsterHpMul || 1),
-    dmg: baseDmg * 1.18 * s.dmgMul * Number(mapMods.monsterDmgMul || 1),
+    hp:  baseHp  * 3 * s.hpMul * Number(mapMods.monsterHpMul || 1),
+    dmg: baseDmg * 0.55 * s.dmgMul * Number(mapMods.monsterDmgMul || 1),
     spd: baseSpd * s.spdMul * Number(mapMods.monsterSpdMul || 1),
     physRes: res.phys / 100,
     fireRes: res.elem / 100,
